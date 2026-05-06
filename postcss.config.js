@@ -1,2 +1,6 @@
-/// <reference types="next" />
-/// <reference types="next/image-types/global" />
+module.exports = {
+  plugins: {
+    tailwindcss: {},
+    autoprefixer: {},
+  },
+};

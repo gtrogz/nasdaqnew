@@ -1,5 +1,2 @@
-node_modules
-.next
-.vercel
-.env*.local
-*.log
+/// <reference types="next" />
+/// <reference types="next/image-types/global" />
